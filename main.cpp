@@ -1,5 +1,7 @@
 // This is made by Daniel Clark
 // no ai was used for this program
+// The purpose of this program is to make a pizza order and find out what place is cheapest
+// and the budget and the coupon percentage of the order as well
 
 #include <iostream>
 #include <iomanip> // fixed
